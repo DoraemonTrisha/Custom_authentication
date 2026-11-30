@@ -48,9 +48,9 @@ export default function Footer() {
             </p>
             <ul className="space-y-3 text-sm">
               <li>Web Development</li>
-              <li>Mathematics</li>
-              <li>Science</li>
-              <li>English</li>
+              <li>Data Analytics</li>
+              <li>Digital Marketing</li>
+              <li>Python & Django</li>
             </ul>
           </div>
           <div>
