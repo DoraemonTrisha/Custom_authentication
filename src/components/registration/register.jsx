@@ -37,38 +37,38 @@ export default function Register() {
     name = e.target.name;
     value = e.target.value;
     if (name === "first_name") {
-      if (value.length === 0) {
+      if (value.trim().length === 0) {
         setUser({ ...user, first_name: "" });
         setError({ ...error, first_name: "First name is required" });
       } else {
-        setUser({ ...user, first_name: value });
+        setUser({ ...user, first_name: value.trim() });
         setError({ ...error, first_name: "" });
       }
     }
     if (name === "last_name") {
-      if (value.length === 0) {
+      if (value.trim().length === 0) {
         setUser({ ...user, last_name: "" });
         setError({ ...error, last_name: "Last name is required" });
       } else {
-        setUser({ ...user, last_name: value });
+        setUser({ ...user, last_name: value.trim() });
         setError({ ...error, last_name: "" });
       }
     }
     if (name === "email") {
-      if (value.length === 0) {
+      if (value.trim().length === 0) {
         setUser({ ...user, email: "" });
         setError({ ...error, email: "Email is required" });
       } else {
-        setUser({ ...user, email: value });
+        setUser({ ...user, email: value.trim() });
         setError({ ...error, email: "" });
       }
     }
     if (name === "password") {
-      if (value.length === 0) {
+      if (value.trim().length === 0) {
         setUser({ ...user, password: "" });
         setError({ ...error, password: "Password is required" });
       } else {
-        setUser({ ...user, password: value });
+        setUser({ ...user, password: value.trim() });
         setError({ ...error, password: "" });
       }
     }

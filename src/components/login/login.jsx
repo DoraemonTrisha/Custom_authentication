@@ -28,20 +28,20 @@ export default function Login({ setIsLoggedIn }) {
     name = e.target.name;
     value = e.target.value;
     if (name === "email") {
-      if (value.length === 0) {
+      if (value.trim().length === 0) {
         setUser({ ...user, email: "" });
         setError({ ...error, email: "Email address is required" });
       } else {
-        setUser({ ...user, email: value });
+        setUser({ ...user, email: value.trim() });
         setError({ ...error, email: "" });
       }
     }
     if (name === "password") {
-      if (value.length === 0) {
+      if (value.trim().length === 0) {
         setUser({ ...user, password: "" });
         setError({ ...error, password: "Password is required" });
       } else {
-        setUser({ ...user, password: value });
+        setUser({ ...user, password: value.trim() });
         setError({ ...error, password: "" });
       }
     }
