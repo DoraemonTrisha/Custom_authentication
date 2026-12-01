@@ -145,7 +145,7 @@ export default function Login({ setIsLoggedIn }) {
             disabled={loading}
             className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition duration-200 disabled:bg-blue-400 disabled:cursor-not-allowed shadow-md"
           >
-            {loading ? "Logging in" : "Submit"}
+            {loading ? "Logging in" : "Logged"}
           </button>
 
           {message && (
